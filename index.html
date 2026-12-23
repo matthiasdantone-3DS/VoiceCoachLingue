@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>VoiceCoach Lingue – Allena il tedesco e l'inglese parlato</title>
+  <meta name="description" content="Voice coach con intelligenza artificiale per esercitare tedesco e inglese parlati: utile per la scuola e per lo scambio all'estero." />
+  <meta name="theme-color" content="#4f46e5" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/icon.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#app">Vai al contenuto</a>
+  <div id="app"></div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="modal" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h2 id="modalTitle"></h2>
+      <p id="modalText"></p>
+      <div class="btn-row end">
+        <button type="button" class="btn ghost" id="modalCancel">Annulla</button>
+        <button type="button" class="btn primary" id="modalConfirm">Conferma</button>
+      </div>
+    </div>
+  </div>
+
+  <noscript>
+    <p style="padding:24px;font-family:sans-serif">VoiceCoach Lingue ha bisogno di JavaScript attivo per funzionare.</p>
+  </noscript>
+
+  <!-- Libreria bcrypt (hash delle password con salt). Licenza in assets/vendor/bcryptjs-LICENSE.txt -->
+  <script src="assets/vendor/bcrypt.js"></script>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
